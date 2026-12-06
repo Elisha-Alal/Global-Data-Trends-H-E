@@ -131,7 +131,7 @@ The analysis followed a structured analytical workflow:
 
 ---
 
-## 🖼️ SQL ANALYSIS SCREENSHOTS
+## 🖼️ TABLEAU ANALYSIS VISUALIZATION
 
 ***NOTE:*** ***Due to some technical issues, I will be presenting this in the presentation directly where i was analysing the data;MYSQLite.online***
 The following visual evidence documents the SQL queries executed and their corresponding outputs:
