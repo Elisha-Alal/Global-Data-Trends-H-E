@@ -38,7 +38,7 @@
 ---
 
 ## 🏢 Project Overview
-
+Did you know that the Global environmental degradation is projected to intensify over the coming years, with warming expected to cross the 1.5°C Paris Agreement threshold around 2030 and current policies putting the world on track for roughly 2.6°C to 2.8°C of warming by century's end, this is accroding to the UN Environmental Programme 2030 projection.
 This project explores global environmental sustainability across 195 countries using structured SQL querying, relational data analysis, and Tableau visualization. Operating from a global climate economics and public policy perspective, the investigation examines carbon dioxide ($\text{CO}_2$) emissions, forested area percentages, agricultural land distribution, population scaling, and land-use trade-offs.
 
 Using a comprehensive dataset covering country-level attributes, the project investigates patterns in aggregate emissions volume, per-capita carbon footprint intensity, forest ecosystem conservation, and agricultural expansion pressure. The analysis applies SQL querying, filtering, sorting, aggregate functions, grouping, conditional logic, window functions, and subqueries to transform raw global data into actionable intelligence.
