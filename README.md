@@ -4,10 +4,13 @@
 ## 📊 Overview
 The following is a  representation of  the analysis from the ***Global Country Information Dataset 2023***, analyzing the Environmental Sustainability  CO2 emissions, forested area, agricultural land, population, land area  Environmental indicator patterns and country contrasts of different nations around the world. Using SQL, Tableau and Github.
 
+## THE PROBLEM 
+Across industrialized economies (such as South Africa, Egypt, Algeria, and Nigeria) and high-pressure agricultural and arid zones (such as Burundi, Lesotho, Kenya, and the Sahel region), millions of people across Africa face worsening droughts, food insecurity, air pollution, and the loss of vital natural resources because rising carbon emissions and heavy agricultural land expansion are steadily shrinking forest cover and straining fragile ecosystems—even as vital carbon sinks like Gabon and the Congo Basin face growing pressure.
+
 ## 🛠️ Tech Stack & Tools
 * **SQL (SQLite):** Data extraction, string sanitization, and metric aggregation.
 * **Tableau Public:** Interactive data visualization and choropleth mapping.
-* **Python (Pandas/Seaborn):** Exploratory data analysis and correlation modeling.
+* **Github:** Exploratory data analysis and correlation modeling.
 
 ---
 ### 📈 Key Insights
