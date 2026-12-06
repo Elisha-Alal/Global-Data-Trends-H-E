@@ -20,8 +20,19 @@ Across industrialized economies (such as South Africa, Egypt, Algeria, and Niger
 
 [![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](YOUR_TABLEAU_PUBLIC_LINK)
 
-![Introdution_of_image](assets/tableau)
+![Introdution_of_image](assets/SQLite.png)
 **Now this is my Tableau data analysis tool which i also used along SQL**
+**WHY THE ANALYSIS MATTERS**
+For People: Clean air, predictable weather, and reliable food and water depend on keeping carbon emissions in check—especially in fast-growing cities like Nairobi and Mombasa, where pollution and climate shocks hit everyday families first.
+
+For Organizations: Businesses, governments, and health agencies like the WHO cannot fix what they cannot measure; separating total emissions from per-capita impact helps leaders target resources where they will actually protect lives and cut costs.
+
+**CALL TO ACTION**
+For Policymakers & Global Leaders: Focus heavy emission cuts on the top 10 polluting nations while directing climate finance and clean energy support to developing countries like Kenya.
+
+For Organizations & Analysts: Use transparent tools like SQL and Tableau to track environmental metrics in real time instead of waiting years for outdated reports.
+
+For Every Individual: Support clean energy, reduce daily waste, and hold local leaders accountable for green urban growth.
 
 
 
