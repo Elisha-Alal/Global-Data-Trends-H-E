@@ -33,4 +33,5 @@ Across industrialized economies (such as South Africa, Egypt, Algeria, and Niger
 
 
 
+
 [![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
