@@ -10,7 +10,7 @@
 ---
 
 ## 📊 Dashboard & Initial Dataset Exploration
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)]([https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
