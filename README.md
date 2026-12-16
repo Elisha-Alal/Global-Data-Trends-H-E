@@ -10,7 +10,7 @@
 ---
 
 ## 📊 Dashboard & Initial Dataset Exploration
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)]([https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
 
 ---
 
@@ -137,35 +137,30 @@ The analysis followed a structured analytical workflow:
 The following visual evidence documents the SQL queries executed and their corresponding outputs:
 
 ### 1. Initial Dataset Exploration & CO₂ Cleaning
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ### 2. Top Emitter Aggregations
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ### 3. Forested Area Extremes
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ### 4. Agricultural Land Comparisons
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ### 5. Per-Capita Normalization Queries
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ### 6. Land-Use Trade-off Calculations
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
-
-
-### 7. Regional Emission Summaries
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
-
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ### 8. Advanced Statistical Aggregations
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 ---
@@ -239,7 +234,7 @@ Analyzing the interaction between forested land and agricultural expansion revea
 ## 📊 Environmental Risk Analytics (Quant Perspective)
 
 To evaluate structural ecological behavior and carbon concentration, advanced quantitative models were executed:
-[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/WORLDSTOPCO2EMISSIONCOUNTRIES/TopEmittersofCO2)
+[![View Dashboard](https://img.shields.io/badge/View%20on-Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/views/THETIMESCO2REPORTS/PATTERNSTOCONSIDER?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
 1. **Tail-Risk Concentration:**
